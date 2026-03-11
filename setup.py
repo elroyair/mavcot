@@ -10,5 +10,6 @@ setup(
     packages=find_packages(),
     scripts=['mavcot/mavcot_proxy.py'],
     include_package_data=True,
+    python_requires='>=3.0',
     install_requires=['pymavlink'],
 )
